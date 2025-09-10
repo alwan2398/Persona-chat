@@ -52,8 +52,8 @@ Deployment: Vercel
 Clone Repository
 
 ```
-git clone https://github.com/username/chat-with-character.git
-cd chat-with-character
+git clone https://github.com/alwan2398/Persona-chat.git
+cd persona-chat
 ```
 
 Install Dependencies
@@ -66,10 +66,14 @@ Setup Environment Variables
 Buat file .env pada root project:
 
 ```
-GROQ_API_KEY=your_groq_api_key
-NEXTAUTH_SECRET=your_auth_secret
-NEXTAUTH_URL=http://localhost:3000
-CONVEX_DEPLOYMENT=your_convex_deployment
+SITE_URL=
+GROQ_API_KEY=
+JWT_PRIVATE_KEY=
+JWKS=
+AUTH_GOOGLE_SECRET=
+AUTH_GOOGLE_ID=
+NEXT_PUBLIC_CONVEX_URL=
+CONVEX_DEPLOYMENT
 ```
 
 Run Convex Dev
@@ -105,3 +109,7 @@ http://localhost:3000
 ### 📄 License
 
 MIT License © 2025
+
+### 🌐 Live Demo
+
+https://persona-chat-five.vercel.app/
